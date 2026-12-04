@@ -8,6 +8,9 @@
 > **DRIMA – Dynamics of Reactive Interacting Multi-Agent**, originalmente desenvolvido em Mathematica.  
 > Este projeto traz o modelo para Python 3.10 com uma arquitetura modular e visualização interativa.
 
+> [!IMPORTANT]
+> **O desenvolvimento continua em [MateusKen/DRIMA-mestrado](https://github.com/MateusKen/DRIMA-mestrado).** Este repositório fica como registro da versão feita no TCC (2025); os novos conteúdos do modelo e do mestrado estão no repositório novo.
+
 ---
 
 # 📌 Sumário
